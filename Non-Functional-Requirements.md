@@ -1,1 +1,3 @@
-non-func
+* Fast
+* Reliable
+* Safe
