@@ -1,15 +1,40 @@
+## Landing page
 
-* Be able to log in
+## User creation
+
+* Create a user with email/password
+* Log in with email/password
+* Log in with Google
+* Log in with Facebook
 * Log out
-* Be able to sign up (standard, facebook, google?)
-* Post a job offer (company)
-* Post his/her skill set/profile (worker)
-* Browse job offers
-* browse worker profiles
+
+## Home page
+
+## My offers page company (name in progress)
+
+* Post a new job offer
+* Delete a job offer
+* Change job offers
+
+## My profile page (worker)
+
+* Change profile info
+* View profile info
+* View accepted offers
+
+## View offers page (in progress)
+
+* Accept an offer (worker)
+* View offers
+* View offer history
+*  
+
+## View workers page
+
+* View worker profiles
+
 * Chat?
-* Accept offers
 * Receive E-mail notifications
 * give referrals
 * see work history
 * payment settings
-etc...
