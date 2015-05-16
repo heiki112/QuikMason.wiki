@@ -2,11 +2,11 @@
 
 * Post work offer
 * Sign up as a worker
-** Who
-** Where
-** Skills
-** Contact
-** Additional information
+* * Who
+* * Where
+* * Skills
+* * Contact
+* * Additional information
 * View How To/ Features
 * Display contact information
 * Work offers are sent to email
