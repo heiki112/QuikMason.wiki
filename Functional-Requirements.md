@@ -4,6 +4,8 @@
 * Sign up as a worker
 * View How To/ Features
 * Display contact information
+* Work offers are sent to email
+* Worker info is sent to email
 
 ## User creation
 
