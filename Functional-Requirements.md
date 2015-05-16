@@ -1,12 +1,18 @@
 ## Minimum viable product
 
 * Post work offer
+    * Who
+    * Where
+    * When
+    * Contact
+    * Additional info
+    * Wages 
 * Sign up as a worker
-* * Who
-* * Where
-* * Skills
-* * Contact
-* * Additional information
+    * Who
+    * Where
+    * Skills
+    * Contact
+    * Additional information
 * View How To/ Features
 * Display contact information
 * Work offers are sent to email
