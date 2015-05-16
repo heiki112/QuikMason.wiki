@@ -7,11 +7,11 @@ b) construction workers to find additional jobs
 ## Non-functional requirements
 [Can be found here](https://github.com/heiki112/QuikMason/wiki/Non-Functional-Requirements)
 ## Roles 
-*Veiko Samma - CPO, CIO, Front-end developer, UI/UX expert etc.
-*Joosep Kibal - back-end developer, system analyst, tester, customer support
-*Heiki Pärn - back-end developer, system analyst, tester, database administrator
-*Sander Gansen - CEO, Visionary, Validate, Customer support, Manager, Marketer, Lawyer, CFO
-*Grete Palgi - Ccontent creator, Customer support, marketer
+* Veiko Samma - CPO, CIO, Front-end developer, UI/UX expert etc.
+* Joosep Kibal - back-end developer, system analyst, tester, customer support
+* Heiki Pärn - back-end developer, system analyst, tester, database administrator
+* Sander Gansen - CEO, Visionary, Validate, Customer support, Manager, Marketer, Lawyer, CFO
+* Grete Palgi - Ccontent creator, Customer support, marketer
 ## Communication
 
 ## Work progress
