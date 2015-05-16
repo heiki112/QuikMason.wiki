@@ -1,18 +1,18 @@
 ## Minimum viable product
 
 * Post work offer
-    * Who
-    * Where
-    * When
-    * Contact
-    * Additional info
-    * Wages 
+    * Who - Company name
+    * Where - Where he/she is looking workers
+    * When - Which time frame the worker is required
+    * Contact - Contact details
+    * Additional info - Info about the job offer
+    * Wages - Hourly/ project based wages
 * Sign up as a worker
-    * Who
-    * Where
-    * Skills
-    * Contact
-    * Additional information
+    * Who - Who is the worker
+    * Where - Where are we able to work
+    * Skills - Which skills the worker has
+    * Contact - Contact information
+    * Additional information - More info
 * View How To/ Features
 * Display contact information
 * Work offers are sent to email
