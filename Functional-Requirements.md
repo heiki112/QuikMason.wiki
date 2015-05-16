@@ -1,5 +1,10 @@
 ## Landing page
 
+* Post work offer
+* Sign up as a worker
+* View How To/ Features
+* Display contact information
+
 ## User creation
 
 * Create a user with email/password
