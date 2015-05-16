@@ -11,7 +11,7 @@ b) construction workers to find additional jobs
 * Joosep Kibal - back-end developer, system analyst, tester, customer support
 * Heiki Pärn - back-end developer, system analyst, tester, database administrator
 * Sander Gansen - CEO, Visionary, Validate, Customer support, Manager, Marketer, Lawyer, CFO
-* Grete Palgi - Ccontent creator, Customer support, marketer
+* Grete Palgi - Content creator, Customer support, marketer
 ## Communication
 
 ## Work progress
