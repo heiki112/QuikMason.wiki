@@ -7,3 +7,4 @@ https://courses.cs.ut.ee/2014/tvp/fall/Main/Teams
 * https://github.com/Maaartin/SportAnalyze/wiki
 
 
+ 
