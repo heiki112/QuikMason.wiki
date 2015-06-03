@@ -17,6 +17,7 @@
 * Display contact information
 * Work offers are sent to email
 * Worker info is sent to email
+* Customer feedback form
 
 ## User creation
 
