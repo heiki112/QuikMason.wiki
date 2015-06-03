@@ -56,3 +56,9 @@
 * give referrals
 * see work history
 * payment settings
+
+## Database
+
+* Save job offers
+* Save worker info
+* Save feedback info
