@@ -16,5 +16,7 @@ b) construction workers to find additional jobs
 
 ## Work progress
 
+* Created a MVP
+
 ## Scope
 
