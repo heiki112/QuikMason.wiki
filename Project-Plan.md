@@ -22,6 +22,7 @@ b) construction workers to find additional jobs
 
 Milestone 1
 * MVP released
+
 Milestone 2
 * Assigned roles to team members
 * Started with project documentation
